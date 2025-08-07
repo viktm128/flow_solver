@@ -5,8 +5,8 @@
 #include "cell.h"
 
 Cell::Cell(): endpoint(false) {
-    color = '.'
-    direction = '.'
+    color = '.';
+    direction = '.';
 }
 
 Cell::Cell(char endpoint_color): endpoint(true) {

@@ -10,8 +10,7 @@ include_directories(include)
 file(GLOB_RECURSE SOURCES "src/*.cpp")
 
 # Build solver
-add_executable(flow ${SOURCES}
-        src/cell.cpp)
+add_executable(flow ${SOURCES})
 
 # Unit Testing
 # file(GLOB_RECURSE TEST_SOURCES "tests/cpp_tests/*.cpp")

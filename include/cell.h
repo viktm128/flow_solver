@@ -18,7 +18,7 @@ public:
     void clear();
 
 private:
-    const bool endpoint;
+    bool endpoint;  // should never be changed after initialization
     char color;
     char direction;
 };
