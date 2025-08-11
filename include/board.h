@@ -15,9 +15,11 @@ using namespace std;
 
 class Board {
 public:
-    Board(string filename);
-    void read_file(string filename);
+    explicit Board(const string& filename);
     void print_grid() const;
+    bool is_valid() const;
+    Cell get_cell(Position pos) const;
+    Position get_next(Position pos) const;
 
 
 private:

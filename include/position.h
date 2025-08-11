@@ -16,6 +16,11 @@ struct Position {
     Position() : row(0), col(0) {}  // default constructor
     Position(size_t r, size_t c) : row(r), col(c) {}
 
+    bool is_valid(size_t max_rows, size_t max_cols) const {
+        // if size_t is set to negative, it will wrap to SIZE_MAX
+        return row < max_rows && col < max_cols;
+    }
+
     bool operator==(const Position& other) const {
         return row == other.row && col == other.col;
     }

@@ -1,11 +1,10 @@
 #include <iostream>
 #include "board.h"
-#include <filesystem>
 
 int main() {
-    std::cout << "Current working directory: " << std::filesystem::current_path() << "\n";
-
-    Board b("../levels/examples/example00.txt");
-    b.print_grid();
+    // Board b("../levels/examples/example01.txt");
+    //b.print_grid();
+    std::size_t a = 0;
+    a--;
     return 0;
 }

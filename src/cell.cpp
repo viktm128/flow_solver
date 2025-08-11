@@ -18,6 +18,11 @@ bool Cell::is_endpoint() const {
     return endpoint;
 }
 
+bool Cell::is_filled() const {
+    return color != '.' && direction != '.';
+}
+
+
 char Cell::get_color() const {
     return color;
 }
@@ -35,11 +40,13 @@ void Cell::set_direction(char new_direction) {
     if (!endpoint) direction = new_direction;
 }
 
+
 void Cell::clear() {
     if (!endpoint) {
         color = '.';
         direction = '.';
     }
 }
+
 
 

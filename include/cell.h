@@ -4,6 +4,7 @@
 
 #ifndef CELL_H
 #define CELL_H
+#include "position.h"
 
 class Cell {
 public:
@@ -11,6 +12,7 @@ public:
     Cell(char endpoint_color);
 
     bool is_endpoint() const;
+    bool is_filled() const;
     char get_color() const;
     char get_direction() const;
     void set_color(char new_color);
